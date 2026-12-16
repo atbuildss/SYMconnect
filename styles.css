@@ -6,4 +6,4 @@ header{border-bottom:1px solid #26262c}nav,.navlinks,.brand,.pill,.actions,.eyeb
 @media(max-width:700px){.navlinks{display:none}.pill{margin-left:auto}.bar,.session{padding:12px}.session{font-size:.82rem}.session button,.samples button{font-size:.85rem;padding:8px 10px}.desktop{aspect-ratio:1.5}#prompt{padding:13px}#prompt p{font-size:.83rem;margin:6px 0}#prompt button{padding:6px 10px}.actions{gap:16px}.brand{font-size:1.17rem}.brand svg{width:32px}.pill{padding:7px 12px}.hero h1{font-size:clamp(2.3rem,10.65vw,3.85rem)}.meta,details,.caption{font-size:.82rem}footer{gap:15px}footer strong{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#pointer.active{animation:none}}
 
-.previous{font-size:.9rem;color:#c8c5ce;text-decoration:underline;text-underline-offset:4px}
+.compat{max-width:430px;margin-top:18px;font-size:.92rem;color:#bab8c1}.compat strong{color:#eeeced}.previous{color:#ff958b;text-decoration:underline;text-underline-offset:4px}
