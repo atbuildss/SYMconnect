@@ -5,7 +5,7 @@
     pairing: ['Check the pairing details', 'Ask the host to confirm that the app is still open and shows “Live session ready.” Use the current ID and password over a trusted channel. Restarting the host app changes both.'],
     permissions: ['Ask the host for control', 'Viewing starts before control. Select Request Control and wait for the device owner to approve it in Windows. If the host declines, continue with view-only support.'],
     streaming: ['Reduce the stream size', 'In the viewer, open Stream Quality. Choose Fast / Low Bandwidth and apply it. This reduces the image width and JPEG quality. Check whether moving the pointer now feels more responsive.'],
-    transfer: ['Check the transfer requirements', 'Confirm that control is approved and the two clients are compatible. The public 0.2.27 client limits each file to 8 MiB. For a larger file, use an approved file-sharing service.'],
+    transfer: ['Check the transfer requirements', 'Confirm that control is approved and the two clients are compatible. The 0.2.28 client allows up to 100 MiB per file with a compatible relay. The 0.2.27 client limits each file to 8 MiB. For a larger file, use an approved file-sharing service.'],
     connection: ['Check the relay connection', 'Keep the app open while it retries. Confirm both PCs are online. If the relay health page is unavailable, wait for the service to recover before trying again.'],
     review: ['More detail needed', 'Describe one SYMconnect issue at a time. Mention what you were trying to do and what happened. Leave out any IDs, passwords and personal information.'],
     private: ['Remove private information', 'Describe the symptom without a session ID, pairing code, email address or link.']

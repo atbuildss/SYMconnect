@@ -1,6 +1,6 @@
 # SYMconnect for Windows
 
-[**Download SYMconnect 0.2.27 for Windows x64**](https://github.com/atbuildss/SYMconnect/releases/download/v0.2.27/SYMconnect-Setup-0.2.27.exe) · [Release and SHA-256](https://github.com/atbuildss/SYMconnect/releases/tag/v0.2.27) · [Application source](https://github.com/atbuildss/SYMconnect/tree/main)
+[**Download SYMconnect 0.2.28 preview for Windows x64**](https://github.com/atbuildss/SYMconnect/releases/download/windows-0.2.28/SYMconnect-Setup-0.2.28.exe) · [Release and SHA-256](https://github.com/atbuildss/SYMconnect/releases/tag/windows-0.2.28) · [Application source](https://github.com/atbuildss/SYMconnect/tree/main)
 
 This release is unsigned. Compare the installer digest with GitHub before installing it. Only connect with a trusted supporter.
 
