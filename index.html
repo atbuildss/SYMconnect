@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Download SYMconnect for Windows. Share your screen with a trusted supporter and choose when to allow control.">
+<title>SYMconnect • Remote support for Windows</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><nav class="wrap">
+<a class="brand" href="#home" aria-label="SYMconnect home"><svg viewBox="0 0 44 36" fill="none" stroke="currentColor" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 17H5v12h16v-6M2 33h22M30 19h9V7H23v6M20 3h22"/><path d="M13 22c0-7 5-11 11-11m7 3c0 7-5 11-11 11" stroke="#ff5149"/></svg>SYMconnect</a>
+<div class="navlinks"><a href="#workflow">How it works</a><a href="#help">Get help</a><a href="https://github.com/atbuildss/SYMconnect" target="_blank" rel="noreferrer">GitHub</a></div>
+<a class="pill" href="#download">Download</a>
+</nav></header>
+<main id="home">
+<section class="wrap hero" id="download">
+<div class="copy">
+<div class="eyebrow"><svg viewBox="0 0 18 18" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M0 2.5l7-1V8H0zm8.5-1L18 0v8H8.5zM0 9.5h7V16l-7-1zm8.5 0H18V18l-9.5-1.5z"/></svg> WINDOWS 10 &amp; 11 &nbsp; / &nbsp; x64</div>
+<h1>Remote support.<br><span>Your call.</span></h1>
+<p>Share your screen with someone you trust. You decide when they can use your mouse and keyboard.</p>
+<div class="actions">
+<a class="cta" id="get" href="https://github.com/atbuildss/SYMconnect/releases/download/v0.2.27/SYMconnect-Setup-0.2.27.exe"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download for Windows</a>
+<a class="textlink" href="https://github.com/atbuildss/SYMconnect/releases/tag/v0.2.27" target="_blank" rel="noreferrer">Release notes</a>
+</div>
+<div class="meta">v0.2.27 &nbsp; · &nbsp; 30.0 MiB &nbsp; · &nbsp; Unsigned installer</div>
+<details><summary>Verify the installer</summary>
+<p>Compare the SHA-256 value of your download with the digest on GitHub. A matching hash checks the file contents. This installer has no Windows publisher signature.</p>
+<code>a43efb377d2a910e22474d62b15180161c5cb9783dd41f9f62e24b101322fb51</code>
+</details>
+</div>
+<div class="preview">
+<div class="frame">
+<div class="bar"><div><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="3" width="16" height="11" rx="2"/><path d="M10 14v3m-4 0h8"/></svg>Support session</div><div id="mode">View only</div></div>
+<div class="desktop">
+<svg class="wallpaper" viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#291525"/><stop offset=".52" stop-color="#93192c"/><stop offset="1" stop-color="#230e18"/></linearGradient>
+<linearGradient id="pink" x1=".1" y1="1" x2=".9" y2="0"><stop stop-color="#4c0b23"/><stop offset=".5" stop-color="#ef3e3a"/><stop offset=".8" stop-color="#ff8c70"/><stop offset="1" stop-color="#ffdebc"/></linearGradient>
+<linearGradient id="red" x1=".05" y1="0" x2=".8" y2=".9"><stop stop-color="#ff9880"/><stop offset=".35" stop-color="#ea212a"/><stop offset=".78" stop-color="#8c0d27"/><stop offset="1" stop-color="#360921"/></linearGradient>
+<linearGradient id="shadow" x1="0" y1="1" x2="1" y2=".2"><stop stop-color="#150d1a"/><stop offset=".6" stop-color="#4f0d23"/><stop offset="1" stop-color="#f73331"/></linearGradient>
+</defs>
+<path fill="url(#bg)" d="M0 0h640v400H0z"/>
+<path fill="url(#pink)" d="M-40 335C195 300 61 40 343 66s259 116 365-95v431H-40Z"/>
+<path fill="url(#red)" d="M-64 263C228 355 104-31 404 4c152 16 159 198 340 43v432H-64Z"/>
+<path fill="url(#shadow)" d="M-28 412C85 180 195 174 341 213S533 282 668 69v358Z"/>
+<path fill="url(#pink)" d="M41 440C308 204 166 24 435 74c-156-1-96 305-318 372Z"/>
+<path fill="url(#red)" d="M83 440C358 264 213 33 458 76S598 315 735 199v240Z"/>
+<path fill="url(#shadow)" d="M236 442C417 360 293 56 517 91c133 15 55 187 203 205v143Z"/>
+<path fill="url(#red)" d="M288 436C541 419 327 51 671 116c-164 14-66 248-171 319Z"/>
+</svg>
+<div id="prompt" hidden><strong>Allow remote control?</strong><p>Your supporter wants to use the mouse and keyboard.</p><div><button id="deny">Decline</button><button id="allow">Approve</button></div></div>
+<svg id="pointer" width="28" height="32" viewBox="0 0 24 28" aria-hidden="true"><path d="M2 2v22l6-6 4 8 4-2-4-8h9z" stroke="#17131a" stroke-width="1.6" fill="white"/></svg>
+</div>
+<div class="session"><span id="detail" aria-live="polite">The host is sharing their screen.</span><button id="request">Request control</button></div>
+</div>
+<div class="caption">Interactive preview &nbsp; · &nbsp; No device connected</div>
+</div>
+</section>
+<section class="guide" id="workflow"><div class="wrap">
+<div class="eyebrow">HOW IT WORKS</div><h2>One app on both PCs.</h2>
+<div class="steps">
+<article><h3>Open SYMconnect</h3><p>Install the same version on both Windows PCs. The host waits for “Live session ready.”</p></article>
+<article><h3>Pair privately</h3><p>Share the current ID and password with a trusted supporter. Once they join, your screen is visible to them.</p></article>
+<article><h3>Choose who can control</h3><p>Approve or decline a control request on the host PC. Close the app to end the session and invalidate the pairing details.</p></article>
+</div></div></section>
+<section class="wrap help" id="help">
+<div><div class="eyebrow">SYMCONNECT HELP</div><h2>What went wrong?</h2><p>Describe a single issue in English. A small text classifier runs in your browser and matches it to a troubleshooting guide.</p>
+<p class="hint">Keep IDs and passwords private. This tool cannot connect to your device or change its settings.</p></div>
+<div><form id="helpform" autocomplete="off"><label for="issue">Describe the issue</label><textarea maxlength="240" id="issue" spellcheck="false" required placeholder="I can see the screen but my keyboard does nothing."></textarea>
+<div class="samples"><button type="button" data-sample="I can see the screen but my keyboard does nothing.">Keyboard</button><button type="button" data-sample="The video is choppy and the screen freezes.">Slow stream</button><button type="button" data-sample="My file upload failed.">File transfer</button></div>
+<button class="cta">Find a fix</button></form>
+<div id="result" aria-live="polite" hidden><strong></strong><p></p><small></small></div></div>
+</section>
+</main>
+<footer class="wrap"><strong>SYMconnect</strong><a href="https://github.com/atbuildss/SYMconnect/blob/main/SECURITY.md">Security policy</a><a href="https://symconnect.onrender.com/health" rel="noreferrer" target="_blank">Relay health</a><a href="https://github.com/atbuildss/SYMconnect/issues">Report an issue</a></footer>
+<script src="triage.js"></script><script src="script.js"></script>
+</body></html>
